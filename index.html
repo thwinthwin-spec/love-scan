@@ -1,0 +1,252 @@
+﻿<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You, With Love</title>
+  <meta name="theme-color" content="#f7d9e3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Myanmar:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ambient background -->
+  <div class="ambient" aria-hidden="true">
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="glow glow-c"></div>
+    <div class="grain"></div>
+  </div>
+  <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+
+  <!-- LOCK / PASSWORD SCREEN -->
+  <main class="gate" id="gate">
+    <div class="gate-card">
+      <p class="eyebrow">a little secret, just for you</p>
+      <div class="lock-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="72" height="72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 6C24.268 6 18 12.268 18 20v8h-4a4 4 0 00-4 4v22a4 4 0 004 4h36a4 4 0 004-4V32a4 4 0 00-4-4h-4v-8c0-7.732-6.268-14-14-14zm0 5c4.97 0 9 4.03 9 9v8H23v-8c0-4.97 4.03-9 9-9zm0 24a4 4 0 110 8 4 4 0 010-8z" fill="url(#heartGrad)"/>
+          <path d="M32 38.5c-2.5-2.5-6.5-1.8-6.5 1.5 0 2.2 2.2 4 6.5 7.5 4.3-3.5 6.5-5.3 6.5-7.5 0-3.3-4-4-6.5-1.5z" fill="#fff7f9"/>
+          <defs>
+            <linearGradient id="heartGrad" x1="14" y1="10" x2="50" y2="58" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#d46a86"/>
+              <stop offset="1" stop-color="#a83a5c"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <h1 class="gate-title">Our Little World</h1>
+      <p class="gate-sub">ဒီနေရာလေးက မင်းအတွက်ပဲ ရည်ရွယ်ထားတာပါ<br><span class="soft">Enter the secret password to open my heart.</span></p>
+
+      <form class="pass-form" id="passForm" autocomplete="off">
+        <label class="field-label" for="password">Secret Password</label>
+        <div class="input-wrap">
+          <span class="input-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.35-10.2-8.7C.33 9.96 1.02 7.2 3.12 5.28 5.1 3.48 8.04 3.66 9.84 5.4L12 7.5l2.16-2.1c1.8-1.74 4.74-1.92 6.72-.12 2.1 1.92 2.79 4.68 1.32 7.02C19.5 16.65 12 21 12 21z"/></svg>
+          </span>
+          <input id="password" class="pass-input" type="password" inputmode="numeric" placeholder="Enter password" aria-describedby="passError" />
+          <button type="button" class="toggle-pass" id="togglePass" aria-label="Show password">
+            <svg id="eyeIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+        <p class="pass-error" id="passError" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn-open" id="openBtn">
+          <span>Open with love</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.35-10.2-8.7C.33 9.96 1.02 7.2 3.12 5.28 5.1 3.48 8.04 3.66 9.84 5.4L12 7.5l2.16-2.1c1.8-1.74 4.74-1.92 6.72-.12 2.1 1.92 2.79 4.68 1.32 7.02C19.5 16.65 12 21 12 21z"/></svg>
+        </button>
+      </form>
+      <p class="gate-hint">hint: our special number ♥</p>
+    </div>
+    <p class="gate-footer">made with all my love</p>
+  </main>
+  <!-- MAIN ROMANTIC SITE (revealed after password) -->
+  <div class="site" id="site" aria-hidden="true">
+    <header class="hero" id="home">
+      <nav class="nav">
+        <div class="brand">
+          <span class="brand-mark">♥</span>
+          <span class="brand-name">For You</span>
+        </div>
+        <div class="nav-links">
+          <a href="#letter">Letter</a>
+          <a href="#moments">Moments</a>
+          <a href="#forever">Forever</a>
+        </div>
+      </nav>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">this is for the one i love</p>
+          <h2 class="hero-title">
+            <span class="hero-title-line">Every moment with you</span>
+            <span class="hero-title-line script">is my favorite.</span>
+          </h2>
+          <p class="hero-lead">
+            မင်းက ငါ့ဘဝရဲ့ အလှပဆုံး လက်ဆောင်လေးပါ။ 
+            မင်းရှိတဲ့နေ့တိုင်းက ပိုပျော်ရွှင်ပြီး ပိုနွေးထွေးတယ်။
+          </p>
+          <p class="hero-lead soft">
+            You are the reason my ordinary days feel magical. 
+            This little place holds pieces of us &mdash; and all my love for you.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#moments">See our moments</a>
+            <a class="btn-ghost" href="#letter">Read my letter</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame hero-frame">
+            <div class="frame-mat">
+              <img src="images/photo1.png" alt="Our beautiful moment together" class="hero-photo" />
+            </div>
+            <div class="frame-tag">my favorite person ♥</div>
+            <div class="frame-heart frame-heart-a" aria-hidden="true">♥</div>
+            <div class="frame-heart frame-heart-b" aria-hidden="true">♥</div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#letter" aria-label="Scroll down">
+        <span>scroll</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </a>
+    </header>
+
+    <!-- LOVE LETTER -->
+    <section class="section letter-section" id="letter">
+      <div class="section-inner letter-layout">
+        <div class="letter-photo-wrap">
+          <div class="photo-frame letter-frame">
+            <div class="frame-mat">
+              <img src="images/photo5.png" alt="A sweet memory" loading="lazy" />
+            </div>
+          </div>
+          <div class="polaroid polaroid-a">
+            <img src="images/photo6.png" alt="A lovely moment" loading="lazy" />
+            <span>us ♥</span>
+          </div>
+        </div>
+        <div class="letter-card">
+          <p class="eyebrow">a letter from my heart</p>
+          <h2 class="section-title">To My Love</h2>
+          <div class="letter-body">
+            <p>ချစ်ရတဲ့သူလေးရေ၊</p>
+            <p>
+              မင်းကို တွေ့ခဲ့တဲ့နေ့ကစပြီး ငါ့ဘဝက ပိုလှလာခဲ့တယ်။ 
+              မင်းရဲ့ အပြုံးလေးတစ်ခုက ငါ့ရဲ့ ပင်ပန်းမှုတွေကို အကုန်မေ့သွားစေတယ်။
+              မင်းနားမှာ ရှိနေရတဲ့ အချိန်တိုင်းက ငါ့အတွက် အဖိုးတန်ဆုံး အချိန်တွေပါ။
+            </p>
+            <p>
+              Thank you for being my happiness, my comfort, and my home. 
+              No matter where life takes us, I want to keep choosing you &mdash; today, tomorrow, and always.
+            </p>
+            <p class="letter-sign">Forever yours,<br><span class="script sign-script">With all my love</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="moments">
+      <div class="section-inner">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">our beautiful memories</p>
+          <h2 class="section-title">Little Moments, Big Love</h2>
+          <p class="section-lead">ပုံလေးတွေထဲမှာ ကျွန်တော်တို့ရဲ့ ချစ်ခြင်းမေတ္တာလေးတွေ အပြည့်ရှိနေတယ်။</p>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <figure class="g-item g-tall" data-index="0">
+            <img src="images/photo3.png" alt="Memory 1" loading="lazy" />
+            <figcaption><span>Sweet Moment</span></figcaption>
+          </figure>
+          <figure class="g-item" data-index="1">
+            <img src="images/photo2.png" alt="Memory 2" loading="lazy" />
+            <figcaption><span>Together</span></figcaption>
+          </figure>
+          <figure class="g-item" data-index="2">
+            <img src="images/photo4.png" alt="Memory 3" loading="lazy" />
+            <figcaption><span>My Smile</span></figcaption>
+          </figure>
+          <figure class="g-item" data-index="3">
+            <img src="images/photo7.png" alt="Memory 4" loading="lazy" />
+            <figcaption><span>My Favorite</span></figcaption>
+          </figure>
+          <figure class="g-item g-tall" data-index="4">
+            <img src="images/photo8.png" alt="Memory 5" loading="lazy" />
+            <figcaption><span>Beautiful You</span></figcaption>
+          </figure>
+          <figure class="g-item" data-index="5">
+            <img src="images/photo6.png" alt="Memory 6" loading="lazy" />
+            <figcaption><span>Precious</span></figcaption>
+          </figure>
+          <figure class="g-item" data-index="6">
+            <img src="images/photo5.png" alt="Memory 7" loading="lazy" />
+            <figcaption><span>Always Us</span></figcaption>
+          </figure>
+          <figure class="g-item" data-index="7">
+            <img src="images/photo1.png" alt="Memory 8" loading="lazy" />
+            <figcaption><span>My Love</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMISE / FOREVER -->
+    <section class="section promise-section" id="forever">
+      <div class="promise-bg" aria-hidden="true">
+        <img src="images/photo4.png" alt="" />
+        <div class="promise-overlay"></div>
+      </div>
+      <div class="section-inner promise-inner">
+        <p class="eyebrow light">my promise to you</p>
+        <h2 class="promise-title">You &amp; Me, <span class="script">Always.</span></h2>
+        <p class="promise-text">
+          ကမ္ဘာကြီးဘယ်လောက်ကြီးကြီး မင်းက ငါ့ရဲ့ အိမ်လေးပါ။<br>
+          <span class="soft-line">In a world full of everything, you are my favorite thing.</span>
+        </p>
+        <div class="promise-hearts" aria-hidden="true">
+          <span>♥</span><span>♥</span><span>♥</span>
+        </div>
+        <div class="promise-cards">
+          <div class="p-card">
+            <div class="p-card-icon">✦</div>
+            <h3>My Happiness</h3>
+            <p>မင်းရဲ့အပြုံးက ငါ့နေ့တိုင်းကို လင်းလက်စေတယ်။</p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-icon">♥</div>
+            <h3>My Love</h3>
+            <p>နေ့တိုင်း နေ့တိုင်း မင်းကို ပိုချစ်မိနေတယ်။</p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-icon">∞</div>
+            <h3>My Forever</h3>
+            <p>အခုလည်း၊ နောက်လည်း၊ အမြဲတမ်း မင်းပဲ။</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <p class="footer-script">made with love, just for you</p>
+        <p class="footer-note">♥ every beat of my heart says your name ♥</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">&#10094;</button>
+    <figure class="lb-figure">
+      <img class="lb-img" id="lbImg" src="" alt="Memory photo" />
+      <figcaption class="lb-cap" id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
